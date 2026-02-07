@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/supply-chain-ai/run_api.py", line 6, in <module>
+    import uvicorn
+ModuleNotFoundError: No module named 'uvicorn'
